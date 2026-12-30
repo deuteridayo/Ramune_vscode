@@ -128,7 +128,7 @@
     {"name": "コメント", "scope": ["comment", "punctuation.definition.comment"], "settings": {"foreground": "#64989C", "fontStyle": "italic"}},
     {"name": "キーワード・#define など", "scope": ["keyword", "storage", "keyword.control.directive", "punctuation.definition.directive"], "settings": {"foreground": "#CC1E77"}},
     {"name": "変数", "scope": ["variable", "support.variable"], "settings": {"foreground": "#17324A"}},
-    {"name": "組み込み型 (int など)", "scope": ["storage.type", "support.type"], "settings": {"foreground": "#0A5FB4"}},
+    {"name": "組み込み型 (int など)", "scope": ["storage.type", "support.type"], "settings": {"foreground": "#0B3BA3"}},
     {"name": "名前のついた型 (using, struct など)", "scope": ["entity.name.type", "entity.name.class", "entity.name.namespace", "entity.name.scope-resolution", "entity.other.inherited-class", "support.class"], "settings": {"foreground": "#0A5FB4", "fontStyle": "bold"}},
     {"name": "関数", "scope": ["entity.name.function", "support.function"], "settings": {"foreground": "#6A35C9"}},
     {"name": "数値・定数", "scope": ["constant.numeric", "constant.language", "constant.other", "constant.character", "support.constant", "variable.language", "keyword.other.unit"], "settings": {"foreground": "#9F4800"}},
