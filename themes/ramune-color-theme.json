@@ -133,7 +133,7 @@
     {"name": "名前のついた型 (using, struct など)", "scope": ["entity.name.type", "entity.name.class", "entity.name.namespace", "entity.name.scope-resolution", "entity.other.inherited-class", "support.class"], "settings": {"foreground": "#0A41DB"}},
     {"name": "関数", "scope": ["entity.name.function", "support.function"], "settings": {"foreground": "#6A35C9"}},
     {"name": "数値・定数", "scope": ["constant.numeric", "constant.language", "constant.other", "constant.character", "support.constant", "variable.language", "keyword.other.unit"], "settings": {"foreground": "#B84A00"}},
-    {"name": "文字列", "scope": ["string"], "settings": {"foreground": "#33780F"}},
+    {"name": "文字列", "scope": ["string"], "settings": {"foreground": "#00786B"}},
     {"name": "エスケープ (\\n など)", "scope": ["constant.character.escape"], "settings": {"foreground": "#245B79"}},
     {"name": "HTMLタグ", "scope": ["entity.name.tag"], "settings": {"foreground": "#CC1E77"}},
     {"name": "HTML属性", "scope": ["entity.other.attribute-name"], "settings": {"foreground": "#245B79", "fontStyle": "italic"}},
