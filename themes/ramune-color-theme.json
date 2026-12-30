@@ -125,7 +125,7 @@
   },
   "tokenColors": [
     {"name": "記号", "scope": ["punctuation", "keyword.operator"], "settings": {"foreground": "#245B79"}},
-    {"name": "コメント", "scope": ["comment", "punctuation.definition.comment"], "settings": {"foreground": "#C9A30A", "fontStyle": "italic"}},
+    {"name": "コメント", "scope": ["comment", "punctuation.definition.comment"], "settings": {"foreground": "#00786B", "fontStyle": "italic"}},
     {"name": "キーワード", "scope": ["keyword", "storage"], "settings": {"foreground": "#DF5898"}},
     {"name": "#define・#include など", "scope": ["keyword.control.directive", "punctuation.definition.directive"], "settings": {"foreground": "#C8377B"}},
     {"name": "変数", "scope": ["variable", "support.variable"], "settings": {"foreground": "#245B79"}},
@@ -133,7 +133,7 @@
     {"name": "名前のついた型 (using, struct など)", "scope": ["entity.name.type", "entity.name.class", "entity.name.namespace", "entity.name.scope-resolution", "entity.other.inherited-class", "support.class"], "settings": {"foreground": "#2E5CDB"}},
     {"name": "関数", "scope": ["entity.name.function", "support.function"], "settings": {"foreground": "#6A35C9"}},
     {"name": "数値・定数", "scope": ["constant.numeric", "constant.language", "constant.other", "constant.character", "support.constant", "variable.language", "keyword.other.unit"], "settings": {"foreground": "#DE6300"}},
-    {"name": "文字列", "scope": ["string"], "settings": {"foreground": "#00786B"}},
+    {"name": "文字列", "scope": ["string"], "settings": {"foreground": "#927A00"}},
     {"name": "エスケープ (\\n など)", "scope": ["constant.character.escape"], "settings": {"foreground": "#245B79"}},
     {"name": "HTMLタグ", "scope": ["entity.name.tag"], "settings": {"foreground": "#C8377B"}},
     {"name": "HTML属性", "scope": ["entity.other.attribute-name"], "settings": {"foreground": "#245B79", "fontStyle": "italic"}},
