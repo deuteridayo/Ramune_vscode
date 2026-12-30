@@ -125,7 +125,7 @@
   },
   "tokenColors": [
     {"name": "記号", "scope": ["punctuation", "keyword.operator"], "settings": {"foreground": "#17324A"}},
-    {"name": "コメント", "scope": ["comment", "punctuation.definition.comment"], "settings": {"foreground": "#4A7E82", "fontStyle": "italic"}},
+    {"name": "コメント", "scope": ["comment", "punctuation.definition.comment"], "settings": {"foreground": "#64989C", "fontStyle": "italic"}},
     {"name": "キーワード・#define など", "scope": ["keyword", "storage", "keyword.control.directive", "punctuation.definition.directive"], "settings": {"foreground": "#CC1E77"}},
     {"name": "変数", "scope": ["variable", "support.variable"], "settings": {"foreground": "#17324A"}},
     {"name": "組み込み型 (int など)", "scope": ["storage.type", "support.type"], "settings": {"foreground": "#0A5FB4"}},
