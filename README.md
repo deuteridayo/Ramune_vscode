@@ -19,10 +19,11 @@ A cute pastel blue light theme for VS Code, with a touch of pink and lavender.
 | プリプロセッサ・HTMLタグ / Preprocessor and HTML tags | `#C8377B` |
 | 型 / Types | `#2E5CDB` |
 | 関数 / Functions | `#6A35C9` |
-| 文字列 / Strings | `#927A00` |
-| 数値 / Numbers | `#DE6300` |
+| 文字列 / Strings | `#008578` |
+| マクロ名 / Macros | `#8554D6` |
+| 数値・定数・JSON／CSSのキー / Numbers, constants and JSON/CSS keys | `#D97706` |
 | 変数・記号 / Variables and punctuation | `#245B79` |
-| コメント / Comments | `#00786B` |
+| コメント / Comments | `#AF980E` |
 
 ## License
 
