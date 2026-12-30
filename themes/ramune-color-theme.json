@@ -128,7 +128,7 @@
     {"name": "コメント", "scope": ["comment", "punctuation.definition.comment"], "settings": {"foreground": "#64989C", "fontStyle": "italic"}},
     {"name": "キーワード・#define など", "scope": ["keyword", "storage", "keyword.control.directive", "punctuation.definition.directive"], "settings": {"foreground": "#CC1E77"}},
     {"name": "変数", "scope": ["variable", "support.variable"], "settings": {"foreground": "#17324A"}},
-    {"name": "組み込み型 (int など)", "scope": ["storage.type", "support.type"], "settings": {"foreground": "#0B3BA3"}},
+    {"name": "組み込み型 (int など)", "scope": ["storage.type", "support.type"], "settings": {"foreground": "#0B3BA3", "fontStyle": "bold"}},
     {"name": "名前のついた型 (using, struct など)", "scope": ["entity.name.type", "entity.name.class", "entity.name.namespace", "entity.name.scope-resolution", "entity.other.inherited-class", "support.class"], "settings": {"foreground": "#0B3BA3", "fontStyle": "bold"}},
     {"name": "関数", "scope": ["entity.name.function", "support.function"], "settings": {"foreground": "#6A35C9"}},
     {"name": "数値・定数", "scope": ["constant.numeric", "constant.language", "constant.other", "constant.character", "support.constant", "variable.language", "keyword.other.unit"], "settings": {"foreground": "#9F4800"}},
@@ -136,7 +136,7 @@
     {"name": "エスケープ (\\n など)", "scope": ["constant.character.escape"], "settings": {"foreground": "#17324A"}},
     {"name": "HTMLタグ", "scope": ["entity.name.tag"], "settings": {"foreground": "#CC1E77"}},
     {"name": "HTML属性", "scope": ["entity.other.attribute-name"], "settings": {"foreground": "#17324A", "fontStyle": "italic"}},
-    {"name": "JSON・CSSのキー", "scope": ["support.type.property-name", "meta.property-name"], "settings": {"foreground": "#9F4800"}},
+    {"name": "JSON・CSSのキー", "scope": ["support.type.property-name", "meta.property-name"], "settings": {"foreground": "#9F4800", "fontStyle": ""}},
     {"name": "Markdown見出し", "scope": ["markup.heading", "entity.name.section"], "settings": {"foreground": "#6A35C9", "fontStyle": "bold"}},
     {"name": "太字", "scope": "markup.bold", "settings": {"fontStyle": "bold"}},
     {"name": "斜体", "scope": "markup.italic", "settings": {"fontStyle": "italic"}}
