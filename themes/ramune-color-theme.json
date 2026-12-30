@@ -154,6 +154,8 @@
     "variable": "#245B79",
     "parameter": "#245B79",
     "property": "#245B79",
-    "enumMember": "#DE6300"
+    "enumMember": "#DE6300",
+    "operatorOverload": "#245B79",
+    "memberOperatorOverload": "#245B79"
   }
 }
