@@ -126,8 +126,8 @@
   "tokenColors": [
     {"name": "記号", "scope": ["punctuation", "keyword.operator"], "settings": {"foreground": "#245B79"}},
     {"name": "コメント", "scope": ["comment", "punctuation.definition.comment"], "settings": {"foreground": "#C9A30A", "fontStyle": "italic"}},
-    {"name": "キーワード", "scope": ["keyword", "storage"], "settings": {"foreground": "#CC1E77"}},
-    {"name": "#define・#include など", "scope": ["keyword.control.directive", "punctuation.definition.directive"], "settings": {"foreground": "#E63E94"}},
+    {"name": "キーワード", "scope": ["keyword", "storage"], "settings": {"foreground": "#DF5898"}},
+    {"name": "#define・#include など", "scope": ["keyword.control.directive", "punctuation.definition.directive"], "settings": {"foreground": "#C8377B"}},
     {"name": "変数", "scope": ["variable", "support.variable"], "settings": {"foreground": "#245B79"}},
     {"name": "組み込み型 (int など)", "scope": ["storage.type", "support.type"], "settings": {"foreground": "#2E5CDB"}},
     {"name": "名前のついた型 (using, struct など)", "scope": ["entity.name.type", "entity.name.class", "entity.name.namespace", "entity.name.scope-resolution", "entity.other.inherited-class", "support.class"], "settings": {"foreground": "#2E5CDB"}},
