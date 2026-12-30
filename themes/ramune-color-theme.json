@@ -27,7 +27,7 @@
     "editorBracketHighlight.foreground3": "#245B79",
     "editorBracketHighlight.unexpectedBracket.foreground": "#C01436",
     "editorError.foreground": "#C01436",
-    "editorWarning.foreground": "#B84A00",
+    "editorWarning.foreground": "#CC5800",
     "editorInfo.foreground": "#0A5FB4",
     "editorWidget.background": "#F5FBFE",
     "editorWidget.border": "#86CAE7",
@@ -132,12 +132,12 @@
     {"name": "組み込み型 (int など)", "scope": ["storage.type", "support.type"], "settings": {"foreground": "#0A41DB"}},
     {"name": "名前のついた型 (using, struct など)", "scope": ["entity.name.type", "entity.name.class", "entity.name.namespace", "entity.name.scope-resolution", "entity.other.inherited-class", "support.class"], "settings": {"foreground": "#0A41DB"}},
     {"name": "関数", "scope": ["entity.name.function", "support.function"], "settings": {"foreground": "#6A35C9"}},
-    {"name": "数値・定数", "scope": ["constant.numeric", "constant.language", "constant.other", "constant.character", "support.constant", "variable.language", "keyword.other.unit"], "settings": {"foreground": "#B84A00"}},
+    {"name": "数値・定数", "scope": ["constant.numeric", "constant.language", "constant.other", "constant.character", "support.constant", "variable.language", "keyword.other.unit"], "settings": {"foreground": "#CC5800"}},
     {"name": "文字列", "scope": ["string"], "settings": {"foreground": "#00786B"}},
     {"name": "エスケープ (\\n など)", "scope": ["constant.character.escape"], "settings": {"foreground": "#245B79"}},
     {"name": "HTMLタグ", "scope": ["entity.name.tag"], "settings": {"foreground": "#CC1E77"}},
     {"name": "HTML属性", "scope": ["entity.other.attribute-name"], "settings": {"foreground": "#245B79", "fontStyle": "italic"}},
-    {"name": "JSON・CSSのキー", "scope": ["support.type.property-name", "meta.property-name"], "settings": {"foreground": "#B84A00", "fontStyle": ""}},
+    {"name": "JSON・CSSのキー", "scope": ["support.type.property-name", "meta.property-name"], "settings": {"foreground": "#CC5800", "fontStyle": ""}},
     {"name": "Markdown見出し", "scope": ["markup.heading", "entity.name.section"], "settings": {"foreground": "#6A35C9", "fontStyle": "bold"}},
     {"name": "太字", "scope": "markup.bold", "settings": {"fontStyle": "bold"}},
     {"name": "斜体", "scope": "markup.italic", "settings": {"fontStyle": "italic"}}
@@ -154,6 +154,6 @@
     "variable": "#245B79",
     "parameter": "#245B79",
     "property": "#245B79",
-    "enumMember": "#B84A00"
+    "enumMember": "#CC5800"
   }
 }
