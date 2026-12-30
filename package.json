@@ -5,6 +5,10 @@
   "version": "0.13.34",
   "icon": "icon.png",
   "publisher": "deuteridayo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deuteridayo/Ramune_vscode.git"
+  },
   "license": "MIT",
   "engines": { "vscode": "^1.80.0" },
   "categories": ["Themes"],
