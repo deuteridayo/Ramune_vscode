@@ -2,13 +2,13 @@
   "name": "ramune-theme",
   "displayName": "Ramune – Pastel Blue Theme",
   "description": "A cute pastel blue light theme with a touch of pink and lavender. ラムネみたいな水色の、かわいいライトテーマ。",
-  "version": "0.12.0",
+  "version": "0.12.1",
   "publisher": "deuteridayo",
   "license": "MIT",
   "engines": { "vscode": "^1.80.0" },
   "categories": ["Themes"],
   "keywords": ["light", "light blue", "pastel", "cute", "kawaii", "blue", "pink", "水色", "パステル", "かわいい"],
-  "galleryBanner": { "color": "#BCE8FB", "theme": "light" },
+  "galleryBanner": { "color": "#BEE4F4", "theme": "light" },
   "contributes": {
     "themes": [
       { "id": "Ramune", "label": "Ramune", "uiTheme": "vs", "path": "./themes/ramune-color-theme.json" }

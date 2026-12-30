@@ -14,7 +14,7 @@ A cute pastel blue light theme for VS Code, with a touch of pink and lavender.
 
 | | |
 |---|---|
-| 背景 / Background | `#EBF9FF` |
+| 背景 / Background | `#EDF9FE` |
 | キーワード / Keywords | `#CC1E77` |
 | `#define` など / Preprocessor | `#E63E94` |
 | 型 / Types | `#0B3BA3` |
