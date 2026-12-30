@@ -6,6 +6,7 @@
 
 A cute light blue theme for VS Code.
 
+[GitHub リポジトリ / Source code](https://github.com/deuteridayo/Ramune_vscode)
 
 ## C++
 
@@ -14,7 +15,6 @@ A cute light blue theme for VS Code.
 ## TypeScript
 
 ![Ramuneの表示例（TypeScriptで配色からCSS変数を生成する）](./screenshots/typescript.png)
-
 
 ## License
 

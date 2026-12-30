@@ -2,7 +2,7 @@
   "name": "ramune-theme",
   "displayName": "Ramune – Pastel Blue Theme",
   "description": "A cute light blue theme for VS Code. 水色をベースにしたかわいいVSCodeのテーマです。",
-  "version": "0.13.34",
+  "version": "1.0.0",
   "icon": "icon.png",
   "publisher": "deuteridayo",
   "repository": {
