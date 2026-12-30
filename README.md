@@ -2,10 +2,9 @@
 
 # Ramune
 
-ラムネみたいな水色に、ピンクとラベンダーをひとさじ。
-VS Codeのかわいいライトテーマです。
+水色をベースにしたかわいいVSCodeのテーマです。
 
-A cute pastel blue light theme for VS Code, with a touch of pink and lavender.
+A cute light blue theme for VS Code.
 
 ## 使い方 / How to use
 
