@@ -27,7 +27,7 @@
     "editorBracketHighlight.foreground3": "#2B6C8F",
     "editorBracketHighlight.unexpectedBracket.foreground": "#C01436",
     "editorError.foreground": "#C01436",
-    "editorWarning.foreground": "#9F4800",
+    "editorWarning.foreground": "#9F5D00",
     "editorInfo.foreground": "#0A5FB4",
     "editorWidget.background": "#F5FBFE",
     "editorWidget.border": "#8FC4DB",
@@ -109,7 +109,7 @@
     "terminal.ansiBlack": "#17324A",
     "terminal.ansiRed": "#C01436",
     "terminal.ansiGreen": "#00716A",
-    "terminal.ansiYellow": "#A34A00",
+    "terminal.ansiYellow": "#A36000",
     "terminal.ansiBlue": "#0A5FB4",
     "terminal.ansiMagenta": "#BE1869",
     "terminal.ansiCyan": "#006A8E",
@@ -117,7 +117,7 @@
     "terminal.ansiBrightBlack": "#48687E",
     "terminal.ansiBrightRed": "#C01436",
     "terminal.ansiBrightGreen": "#00716A",
-    "terminal.ansiBrightYellow": "#A34A00",
+    "terminal.ansiBrightYellow": "#A36000",
     "terminal.ansiBrightBlue": "#0A5FB4",
     "terminal.ansiBrightMagenta": "#BE1869",
     "terminal.ansiBrightCyan": "#006A8E",
@@ -131,12 +131,12 @@
     {"name": "組み込み型 (int など)", "scope": ["storage.type", "support.type"], "settings": {"foreground": "#0B3BA3"}},
     {"name": "名前のついた型 (using, struct など)", "scope": ["entity.name.type", "entity.name.class", "entity.name.namespace", "entity.name.scope-resolution", "entity.other.inherited-class", "support.class"], "settings": {"foreground": "#0B3BA3"}},
     {"name": "関数", "scope": ["entity.name.function", "support.function"], "settings": {"foreground": "#6A35C9"}},
-    {"name": "数値・定数", "scope": ["constant.numeric", "constant.language", "constant.other", "constant.character", "support.constant", "variable.language", "keyword.other.unit"], "settings": {"foreground": "#9F4800"}},
+    {"name": "数値・定数", "scope": ["constant.numeric", "constant.language", "constant.other", "constant.character", "support.constant", "variable.language", "keyword.other.unit"], "settings": {"foreground": "#9F5D00"}},
     {"name": "文字列", "scope": ["string"], "settings": {"foreground": "#33780F"}},
     {"name": "エスケープ (\\n など)", "scope": ["constant.character.escape"], "settings": {"foreground": "#2B6C8F"}},
     {"name": "HTMLタグ", "scope": ["entity.name.tag"], "settings": {"foreground": "#CC1E77"}},
     {"name": "HTML属性", "scope": ["entity.other.attribute-name"], "settings": {"foreground": "#2B6C8F", "fontStyle": "italic"}},
-    {"name": "JSON・CSSのキー", "scope": ["support.type.property-name", "meta.property-name"], "settings": {"foreground": "#9F4800", "fontStyle": ""}},
+    {"name": "JSON・CSSのキー", "scope": ["support.type.property-name", "meta.property-name"], "settings": {"foreground": "#9F5D00", "fontStyle": ""}},
     {"name": "Markdown見出し", "scope": ["markup.heading", "entity.name.section"], "settings": {"foreground": "#6A35C9", "fontStyle": "bold"}},
     {"name": "太字", "scope": "markup.bold", "settings": {"fontStyle": "bold"}},
     {"name": "斜体", "scope": "markup.italic", "settings": {"fontStyle": "italic"}}
@@ -153,6 +153,6 @@
     "variable": "#2B6C8F",
     "parameter": "#2B6C8F",
     "property": "#2B6C8F",
-    "enumMember": "#9F4800"
+    "enumMember": "#9F5D00"
   }
 }
