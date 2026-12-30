@@ -125,7 +125,7 @@
   },
   "tokenColors": [
     {"name": "記号", "scope": ["punctuation", "keyword.operator"], "settings": {"foreground": "#35566E"}},
-    {"name": "コメント", "scope": ["comment", "punctuation.definition.comment"], "settings": {"foreground": "#446A80", "fontStyle": "italic"}},
+    {"name": "コメント", "scope": ["comment", "punctuation.definition.comment"], "settings": {"foreground": "#3F6F73", "fontStyle": "italic"}},
     {"name": "キーワード・#define など", "scope": ["keyword", "storage", "keyword.control.directive", "punctuation.definition.directive"], "settings": {"foreground": "#CC1E77"}},
     {"name": "変数・組み込み型 (int など)", "scope": ["variable", "support.variable", "storage.type", "support.type"], "settings": {"foreground": "#0A5FB4"}},
     {"name": "名前のついた型 (using, struct など)", "scope": ["entity.name.type", "entity.name.class", "entity.name.namespace", "entity.name.scope-resolution", "entity.other.inherited-class", "support.class"], "settings": {"foreground": "#0A5FB4", "fontStyle": "bold"}},
