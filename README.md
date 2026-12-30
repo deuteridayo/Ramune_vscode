@@ -1,3 +1,5 @@
+<img src="./icon.png" width="96" alt="Ramune">
+
 # Ramune
 
 ラムネみたいな水色に、ピンクとラベンダーをひとさじ。
